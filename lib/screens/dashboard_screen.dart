@@ -10,11 +10,12 @@ class DashboardScreen extends StatefulWidget {
 class _DashboardScreenState extends State<DashboardScreen> {
   Map<String, dynamic>? _data;
   String? _error;
+  bool _isLocal = false;
   @override void initState() { super.initState(); _load(); }
   Future<void> _load() async {
     try {
       final data = await api.dashboard();
-      setState(() { _data = data; _error = null; });
+      setState(() { _data = data; _error = null; _isLocal = api.isLocalMode || data['mode'] == 'offline'; });
     } catch (e) { setState(() => _error = e.toString()); }
   }
   Widget _card(String label, Object? value) => Card(
@@ -37,6 +38,17 @@ class _DashboardScreenState extends State<DashboardScreen> {
               : RefreshIndicator(
                   onRefresh: _load,
                   child: ListView(padding: const EdgeInsets.all(16), children: [
+                    if (_isLocal)
+                      const Card(
+                        child: Padding(
+                          padding: EdgeInsets.all(16),
+                          child: Text(
+                            'Offline mode — data stored on this phone',
+                            style: TextStyle(color: GodfatherTheme.textMuted),
+                          ),
+                        ),
+                      ),
+                    if (_isLocal) const SizedBox(height: 12),
                     Row(children: [Expanded(child: _card('Total Projects', _data!['total_projects'])), const SizedBox(width: 12), Expanded(child: _card('Active AI Tasks', _data!['active_tasks']))]),
                     const SizedBox(height: 12),
                     Row(children: [Expanded(child: _card('Completed Tasks', _data!['completed_tasks'])), const SizedBox(width: 12), Expanded(child: _card('Customers', _data!['total_customers']))]),
