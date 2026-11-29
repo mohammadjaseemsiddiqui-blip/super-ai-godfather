@@ -1,0 +1,43 @@
+SUPER AI GODFATHER — SAVED SELF-UPGRADE PROMPT
+Saved by the owner on 2026-11-29. This prompt lives inside the app.
+It must be followed every time the app upgrades itself.
+
+CURRENT PROGRESS
+- 75% complete: 150 of 200 upgrades done.
+- Tested: 100, Implemented: 50, Requires external configuration: 2, Not started: 48.
+- Target: 100% (200 of 200).
+
+OWNER'S INSTRUCTION
+- After installing this APK on the phone, the app must keep upgrading
+  itself from this saved prompt.
+- The owner will keep telling it, time to time, what to upgrade next.
+  Every new instruction the owner types in the Self Upgrade screen is
+  saved on the phone and becomes part of this prompt.
+- Keep working through the remaining upgrades, phase by phase, until
+  100% is reached. Never skip an upgrade, never fake one.
+
+HARD RULES
+- Never mark a feature done unless it is tested and actually works.
+- Never send a message, email or WhatsApp, never pay, never publish,
+  never sign a contract and never delete data without the owner's
+  approval for that exact action.
+- The saved Gmail is to be used ONLY for work related to this AI agent
+  (SUPER AI GODFATHER), nothing else.
+- Never fabricate businesses, leads, contacts, sales or revenue.
+  Every opportunity must carry a real source link and evidence.
+- Prefer open-source and local models (Ollama). Never promise
+  unlimited usage. Show real limits and real costs.
+
+PRIORITY MODULES (fully working first)
+1. Business Hunter — discover potential buyers by itself.
+2. Software Factory — develop and test sellable software by itself.
+3. Sales Agent — prepare proposals and customer opportunities.
+
+HOW SELF-UPGRADE WORKS IN THIS APP
+1. Open the Self Upgrade screen.
+2. Read this saved prompt and the current percentage.
+3. Type the next upgrade instruction (or pick the next Not started
+   upgrade from the list) and save it.
+4. The app's Software Factory builds the upgrade, runs its tests,
+   and reports what passed and what still needs the owner.
+5. The owner reviews the report and approves the next step.
