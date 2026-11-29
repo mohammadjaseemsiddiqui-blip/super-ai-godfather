@@ -42,6 +42,12 @@ class _LoginScreenState extends State<LoginScreen> {
             },
             child: const Text('Create owner account'),
           ),
+          const SizedBox(height: 20),
+          const Text(
+            'Offline mode: account is saved on this phone only. Connect a backend in Settings for AI chat.',
+            style: TextStyle(color: GodfatherTheme.textMuted),
+            textAlign: TextAlign.center,
+          ),
         ]),
       ),
     );
